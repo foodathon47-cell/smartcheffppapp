@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Chef – Healthy Recipes</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #fffaf5;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffefdc;
+      text-align: center;
+      padding: 40px 20px;
+      color: #b35800;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-style: italic;
+      font-size: 1.2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .intro {
+      text-align: center;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
+    }
+
+    .grocery-list,
+    .recipe-section,
+    .health-rating,
+    .allergy-warning {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .grocery-list h2,
+    .recipe-section h2,
+    .health-rating h2,
+    .allergy-warning h2 {
+      color: #b35800;
+      text-align: center;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .recipe-card {
+      background: #fff4e6;
+      border-radius: 10px;
+      padding: 15px 20px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .recipe-card h3 {
+      color: #b35800;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #ffefdc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #b35800;
+    }
+
+    .health-rating {
+      background: #e8f7e8;
+      border: 1px solid #c3e6c4;
+    }
+
+    .allergy-warning {
+      background: #ffe8e8;
+      border: 1px solid #e6c3c3;
+      color: #a80000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Smart Chef 🍳</h1>
+    <p>This site will help you search for interesting recipes and help you choose healthier food.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <p>Here is an example of how it would look in the application. We have foods that we bring in and we are offered recipes.</p>
+    </section>
+
+    <section class="grocery-list">
+      <h2>🛒 Groceries</h2>
+      <ul>
+        <li>5 eggs</li>
+        <li>2 L of oil</li>
+        <li>1 L of milk</li>
+        <li>1 kg of baking powder</li>
+        <li>one chocolate</li>
+        <li>3 tomatoes (paradajza)</li>
+        <li>2 peppers + ketchup</li>
+        <li>tomato sauce (paradajz sos)</li>
+        <li>ajvar</li>
+        <li>cheese (sir)</li>
+        <li>500 g of sugar</li>
+        <li>500 ml of olive oil</li>
+      </ul>
+    </section>
+
+    <section class="recipe-section">
+      <h2>🍰 Recipes</h2>
+      <div class="recipes">
+
+        <div class="recipe-card">
+          <h3>Muffins</h3>
+          <p><strong>Ingredients:</strong></p>
+          <ul>
+            <li>2 eggs</li>
+            <li>125 ml of oil</li>
+            <li>250 ml of milk</li>
+            <li>200 g of sugar</li>
+            <li>400 g of flour</li>
+            <li>1 baking powder</li>
+          </ul>
+          <p><strong>Instructions:</strong> Mix all ingredients and bake for 15 minutes at 185 °C.</p>
+        </div>
+
+        <div class="recipe-card">
+          <h3>Simple Chocolate Cake</h3>
+          <p><strong>Ingredients:</strong></p>
+          <ul>
+            <li>2 eggs</li>
+            <li>200 ml milk</li>
+            <li>150 g sugar</li>
+            <li>100 ml oil</li>
+            <li>1 tsp baking powder</li>
+            <li>100 g melted chocolate</li>
+            <li>200 g flour</li>
+          </ul>
+          <p><strong>Instructions:</strong> Mix wet and dry ingredients separately, combine, bake at 180 °C for 30 min.</p>
+        </div>
+
+        <div class="recipe-card">
+          <h3>Pizza Dough</h3>
+          <ul>
+            <li>1 tbsp sugar</li>
+            <li>25 g yeast</li>
+            <li>3 tbsp olive oil</li>
+            <li>1 tsp salt</li>
+            <li>310 g flour</li>
+            <li>230 ml warm water (45 °C)</li>
+          </ul>
+          <p>Mix, knead, rest 10 min, then bake at 220 °C for 15 min.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="health-rating">
+      <h2>💚 Health Rating</h2>
+      <p>This list provides a base for healthy recipe suggestions. Try using less sugar and oil, and add more vegetables for a balanced meal!</p>
+    </section>
+
+    <section class="allergy-warning">
+      <h2>⚠️ Allergy Warnings</h2>
+      <p><strong>Contains:</strong> eggs, wheat (flour) — please be cautious if allergic.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Chef | Healthy Cooking for Everyone</p>
+  </footer>
+
+</body>
+</html>
